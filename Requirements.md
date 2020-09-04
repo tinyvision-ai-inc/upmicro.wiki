@@ -10,6 +10,7 @@ Here are some requirements from the UPduino 3.0 Discord channel:
 ### Nice to have
 - On board oscillator if this wont increase cost a lot
 - Support a breadboard
+- Forward compatible with an NX FPGA
 
 ## Unknowns
 - Should the 3 color LED be included?
